@@ -371,6 +371,13 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 #etapa1 .etapa .verif { margin-top: 10px; padding-top: 8px; }
 #etapa1 .equipe .cargo { padding: 6px 12px; font-size: .86rem; }
 #etapa1 .equipe { margin-top: 16px; gap: 8px; }
+.jornada.d2 { grid-template-columns: repeat(2, 1fr); gap: 56px; }
+.jornada.d2 .jp-v { font-size: clamp(2.4rem, 4.4vw, 3.6rem); }
+.jornada.d2 .jp ul { list-style: none; margin-top: 14px; padding: 0; }
+.jornada.d2 .jp li { position: relative; padding: 4px 0 4px 18px; font-size: .92rem; line-height: 1.5; color: rgba(255,255,255,.78); }
+.jornada.d2 .jp li::before { content: '→'; position: absolute; left: 0; color: var(--orange); }
+.jornada.d2 .jp .soma { margin-top: 10px; font-size: .88rem; color: rgba(255,255,255,.62); }
+@media(max-width:900px){ .jornada.d2 { grid-template-columns: 1fr; gap: 28px; } }
 .jornada.q4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .jornada.q4 .jp-v { font-size: clamp(1.6rem, 2.6vw, 2.3rem); }
 .jornada.q4 .jp p { font-size: .86rem; }
@@ -456,8 +463,8 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
     <div class="t-label">A recomendação</div>
     <h2 class="t-frase">Primeiro o conteúdo organizado. <em>Depois o YouTube, com direção.</em></h2>
     <div class="tres-col">
-      <div class="bloco"><span class="tag">Conteúdo · comece aqui</span><h3>Organizar e produzir</h3><ul><li>Linha editorial, calendário e roteiros</li><li>Uma diária por mês, com até 8 vídeos e até 10 cortes para Instagram e Shorts</li><li>Tráfego de conteúdo: impulsionamento para ampliar o alcance</li></ul></div>
-      <div class="bloco"><span class="tag">Serviço extra</span><h3>YouTube com direção</h3><ul><li>Opção A: os vídeos da diária também vão para o canal</li><li>Opção B: tudo da A, mais o YouTube como projeto principal, com até 14 vídeos</li><li>Direção do canal nos moldes do trabalho da eWatch</li></ul></div>
+      <div class="bloco"><span class="tag">Plano 01 · Conteúdo</span><h3>Organizar e produzir</h3><ul><li>Linha editorial, calendário e roteiros</li><li>Uma diária por mês, com até 8 vídeos e até 10 cortes para Instagram e Shorts</li><li>Tráfego de conteúdo: impulsionamento para ampliar o alcance</li></ul></div>
+      <div class="bloco"><span class="tag">YouTube com direção</span><h3>Dois planos</h3><ul><li>Plano 01: os vídeos da diária também vão para o canal</li><li>Plano 02: o YouTube como projeto principal, com até 14 vídeos e estrutura de gravação e edição ampliada</li><li>Direção do canal nos moldes do trabalho da eWatch</li></ul></div>
       <div class="bloco"><span class="tag">Projeto personalizado</span><h3>A partir do 6º mês</h3><ul><li>Grupos fechados de WhatsApp</li><li>Lançamentos de rifas e sorteios, dentro da legislação</li><li>Orçado à parte, fora dos planos</li></ul></div>
     </div>
     <p class="t-nota">A ordem importa: o canal do YouTube precisa de pauta, roteiro e rotina de gravação antes de crescer. Esta proposta não inclui campanhas de tráfego de performance.</p>
@@ -482,24 +489,25 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
     <div class="t-label">Conteúdo · Método Jornada · Criação &amp; Conteúdo</div>
     <h2 class="t-frase">Antes de acelerar, <em>organizar o que vocês dizem e como gravam.</em></h2>
 <div class="etapas"><div class="etapa"><div class="etapa-n">01</div><h3>Diagnóstico e linha editorial</h3><p>Ler o que gerou interesse e definir pilares: peças, histórias de entrega, lançamentos e mercado.</p><div class="verif"><b>Como verificar</b>Pilares aprovados por vocês.</div></div><div class="etapa"><div class="etapa-n">02</div><h3>Calendário e roteiros</h3><p>Planejamento mensal e roteiro de cada vídeo, pensado para o Instagram e para o YouTube.</p><div class="verif"><b>Como verificar</b>Calendário aprovado antes de gravar.</div></div><div class="etapa"><div class="etapa-n">03</div><h3>Captação e edição</h3><p>Uma diária por mês, com até 8 vídeos, e edição de até 10 cortes para o Instagram e os Shorts.</p><div class="verif"><b>Como verificar</b>Vídeos e cortes entregues no mês.</div></div><div class="etapa"><div class="etapa-n">04</div><h3>Distribuição e revisão</h3><p>Publicar, impulsionar os melhores conteúdos (tráfego de conteúdo) e ajustar o mês seguinte.</p><div class="verif"><b>Como verificar</b>Relatório com alcance e decisões.</div></div></div><div class="equipe"><span class="rot">Quem executa</span><span class="cargo">Estrategista</span><span class="cargo">Copywriter</span><span class="cargo">Videomaker</span><span class="cargo">Editor de Vídeo</span><span class="cargo">Designer</span><span class="cargo">Social Media</span><span class="cargo">Gestor de Tráfego</span></div>
-    <p class="t-nota">Diária adicional de captação, quando necessária: R$ 800. Os vídeos da diária são usados no Instagram e, se o YouTube estiver contratado, também no canal.</p>
+    <p class="t-nota">Diária adicional de captação, quando necessária: R$ 800. Os vídeos da diária são usados no Instagram, nos Shorts e também no canal do YouTube.</p>
   </div>
 </section>
 <section class="tela " id="youtube">
   <div class="wrap">
-    <div class="t-label">YouTube · duas formas de começar</div>
-    <h2 class="t-frase">O YouTube pede direção própria. <em>Reaproveitar os vídeos ou tê-lo como projeto principal.</em></h2>
+    <div class="t-label">YouTube · dois planos</div>
+    <h2 class="t-frase">O YouTube pede direção própria. <em>No plano 01, com os vídeos da diária. No plano 02, como projeto principal.</em></h2>
     <div class="duas-col" style="margin-top:26px">
-      <div class="bloco"><span class="tag">Opção A · YouTube com direção</span><h3>Os vídeos da diária também no canal</h3><ul>
+      <div class="bloco"><span class="tag">Plano 01 · YouTube com direção</span><h3>Os vídeos da diária também no canal</h3><ul>
         <li>Os vídeos gravados na diária do mês (até 8) são adaptados e publicados no YouTube, além do Instagram</li>
         <li>Pauta, roteiro e título pensados para os dois canais</li>
         <li>Acompanhamento de inscritos, visualização e retenção</li></ul></div>
-      <div class="bloco"><span class="tag">Opção B · YouTube como projeto principal</span><h3>Tudo da A, com até 14 vídeos por mês</h3><ul>
+      <div class="bloco"><span class="tag">Plano 02 · YouTube como projeto principal</span><h3>Tudo do plano 01, com até 14 vídeos por mês</h3><ul>
         <li>8 vídeos exclusivos para o YouTube, mais longos, no formato do canal</li>
         <li>6 vídeos para o Instagram</li>
+        <li>Estrutura de gravação e edição ampliada para o volume</li>
         <li>Direção do canal, roteiro de cada vídeo e acompanhamento</li></ul></div>
     </div>
-    <p class="t-nota">A opção B inclui tudo da opção A e soma o projeto principal. Ainda não sabemos se a The Watch Room já tem canal no YouTube; a direção parte do que existir hoje.</p>
+    <p class="t-nota">O plano 02 inclui tudo do plano 01 e soma o projeto principal. Ainda não sabemos se a The Watch Room já tem canal no YouTube; a direção parte do que existir hoje.</p>
   </div>
 </section>
 <section class="tela off" id="entregaveis">
@@ -514,7 +522,7 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
       <div class="ent"><b>Design e gestão do Instagram</b><span>Cards e carrosséis, publicação e acompanhamento.</span></div>
       <div class="ent"><b>Tráfego de conteúdo</b><span>Impulsionamento dos melhores conteúdos, com verba à parte.</span></div>
       <div class="ent"><b>Relatório mensal</b><span>Alcance, o que funcionou e o que muda no mês seguinte.</span></div>
-      <div class="ent"><b>YouTube</b><span>Serviço extra. Opção A, com os vídeos da diária, ou opção B, que soma até 14 vídeos.</span></div>
+      <div class="ent"><b>YouTube</b><span>Plano 01: os vídeos da diária também no canal. Plano 02: até 14 vídeos, com estrutura ampliada.</span></div>
     </div>
   </div>
 </section>
@@ -534,13 +542,15 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 <section class="tela dark" id="oferta">
   <div class="wrap">
     <div class="t-label">Investimento</div>
-    <h2 class="t-frase">Começa pelo conteúdo. <em>O YouTube entra como extra.</em></h2>
-    <div class="jornada">
-      <div class="jp"><div class="jp-e">Conteúdo · Comece aqui</div><h3>Organizar o conteúdo</h3><div class="jp-v">R$ 3.500<small>/ mês</small></div><p>Linha editorial, roteiros, uma diária por mês com até 8 vídeos, edição de até 10 cortes, design, gestão do Instagram, tráfego de conteúdo e relatório.</p></div>
-      <div class="jp extra"><div class="jp-e">YouTube · Opção A</div><h3>YouTube com direção</h3><div class="jp-v">+ R$ 1.000<small>/ mês</small></div><p>Os vídeos da diária também no canal, com direção de pauta e roteiro.</p></div>
-      <div class="jp extra"><div class="jp-e">YouTube · Opção B</div><h3>YouTube como projeto principal</h3><div class="jp-v">+ R$ 3.000<small>/ mês</small></div><p>A opção A mais R$ 2.000: até 14 vídeos por mês, 8 exclusivos para o YouTube, mais longos, e 6 para o Instagram.</p></div>
+    <h2 class="t-frase">Dois planos, <em>o mesmo ponto de partida: o conteúdo.</em></h2>
+    <div class="jornada d2">
+      <div class="jp"><div class="jp-e">Plano 01 · Conteúdo</div><h3>Organizar o conteúdo, com YouTube</h3><div class="jp-v">R$ 4.500<small>/ mês</small></div>
+        <ul><li>Linha editorial, calendário e roteiros</li><li>Uma diária por mês, com até 8 vídeos</li><li>Edição de até 10 cortes para Instagram e Shorts</li><li>Os vídeos da diária também no canal do YouTube, com direção</li><li>Design, gestão do Instagram e tráfego de conteúdo</li><li>Relatório mensal</li></ul></div>
+      <div class="jp"><div class="jp-e">Plano 02 · YouTube como projeto principal</div><h3>Tudo do plano 01, com até 14 vídeos</h3><div class="jp-v">R$ 6.500<small>/ mês</small></div>
+        <p class="soma">R$ 4.500 do plano 01 + R$ 2.000 de estrutura de gravação e edição</p>
+        <ul><li>8 vídeos exclusivos para o YouTube, mais longos</li><li>6 vídeos para o Instagram</li><li>Estrutura de gravação e edição para o volume</li><li>Direção do canal e roteiro de cada vídeo</li></ul></div>
     </div>
-    <p class="t-nota"><b style="color:#fff">A verba de impulsionamento do tráfego de conteúdo é investida direto nas plataformas</b> e definida com vocês antes de começar. Diária adicional de captação: R$ 800. O YouTube entra por decisão conjunta, nunca automaticamente. Campanhas de performance não fazem parte desta proposta. Grupos fechados e lançamentos são projeto personalizado, orçado à parte.</p>
+    <p class="t-nota"><b style="color:#fff">A verba de impulsionamento do tráfego de conteúdo é investida direto nas plataformas</b> e definida com vocês antes de começar. Diária adicional de captação: R$ 800. Campanhas de performance não fazem parte desta proposta. Grupos fechados e lançamentos são projeto personalizado, orçado à parte.</p>
   </div>
 </section>
 <section class="tela " id="decisao">
@@ -549,7 +559,7 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
     <h2 class="t-frase">Com esse caminho, <em>faz sentido começar pelo conteúdo?</em></h2>
     <p class="t-corpo">O que ainda precisa ficar claro para você decidir?</p>
     <div class="passos">
-      <div class="pp"><div class="pp-n">01</div><b>Aprovação</b><span>Plano de conteúdo e data de início.</span></div>
+      <div class="pp"><div class="pp-n">01</div><b>Aprovação</b><span>Escolha do plano e data de início.</span></div>
       <div class="pp"><div class="pp-n">02</div><b>Diagnóstico editorial</b><span>Acesso ao Instagram e aos materiais que vocês já produzem.</span></div>
       <div class="pp"><div class="pp-n">03</div><b>Calendário no ar</b><span>Linha editorial aprovada e primeiro calendário mensal.</span></div>
     </div>
