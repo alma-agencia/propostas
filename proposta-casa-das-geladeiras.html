@@ -371,6 +371,16 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 #etapa1 .etapa .verif { margin-top: 10px; padding-top: 8px; }
 #etapa1 .equipe .cargo { padding: 6px 12px; font-size: .86rem; }
 #etapa1 .equipe { margin-top: 16px; gap: 8px; }
+.jornada.d2 { grid-template-columns: repeat(2, 1fr); gap: 56px; }
+.jornada.d2 .jp-v { font-size: clamp(2.4rem, 4.4vw, 3.6rem); }
+.jornada.d2 .jp ul { list-style: none; margin-top: 14px; padding: 0; }
+.jornada.d2 .jp li { position: relative; padding: 4px 0 4px 18px; font-size: .92rem; line-height: 1.5; color: rgba(255,255,255,.78); }
+.jornada.d2 .jp li::before { content: '→'; position: absolute; left: 0; color: var(--orange); }
+.jornada.d2 .jp .soma { margin-top: 10px; font-size: .88rem; color: rgba(255,255,255,.62); }
+@media(max-width:900px){ .jornada.d2 { grid-template-columns: 1fr; gap: 28px; } }
+.numeros.n4 { grid-template-columns: repeat(4, 1fr); max-width: 1100px; }
+.numeros.n4 div { padding: 22px 22px; }
+@media(max-width:900px){ .numeros.n4 { grid-template-columns: 1fr 1fr; } }
 .jornada.q4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .jornada.q4 .jp-v { font-size: clamp(1.6rem, 2.6vw, 2.3rem); }
 .jornada.q4 .jp p { font-size: .86rem; }
@@ -401,15 +411,16 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
   <div class="wrap">
     <div class="t-label">Quem somos</div>
     <h2 class="t-frase">Criamos com alma. <em>Entregamos com método.</em></h2>
-    <p class="t-corpo">Vocês chegaram até nós pelo nosso case da Bom Ar Climatizadores. O Método Jornada tem quatro pilares que cobrem da comunicação até a venda. Para a Casa das Geladeiras, vamos trabalhar a jornada inteira: comunicação, geração de demanda, controle do atendimento e qualificação com IA.</p>
+    <p class="t-corpo">Uma agência de marketing digital com presença em mais de cinco estados. O Método Jornada tem quatro pilares que cobrem toda a jornada, da comunicação à venda.</p>
     <div class="pilares">
-      <span class="pilar ativo">Criação &amp; Conteúdo</span>
-      <span class="pilar ativo">Geração de Demanda</span>
-      <span class="pilar ativo">Conversão Inteligente</span>
-      <span class="pilar ativo">Dados &amp; Retenção</span>
+      <span class="pilar">Criação &amp; Conteúdo</span>
+      <span class="pilar">Geração de Demanda</span>
+      <span class="pilar">Conversão Inteligente</span>
+      <span class="pilar">Dados &amp; Retenção</span>
     </div>
-    <div class="numeros">
+    <div class="numeros n4">
       <div><strong>Desde 2019</strong><span>gerando resultados</span></div>
+      <div><strong>+5</strong><span>estados com clientes</span></div>
       <div><strong>+150</strong><span>clientes atendidos</span></div>
       <div><strong>+25</strong><span>nichos de atuação</span></div>
     </div>
