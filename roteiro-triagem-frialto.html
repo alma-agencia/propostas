@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Roteiro de triagem · Grupo Frialto · Gisele</title>
+<style>
+:root{--ink:#101828;--gold:#F9C301;--ind:#605BE5;--bg:#F4F5F7;--line:#E1E4EA;--mut:#667085}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--ink);color:#fff;padding:26px 32px}
+header .k{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+header h1{margin:6px 0 10px;font-size:1.9rem;letter-spacing:-.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px} .chip{background:rgba(255,255,255,.1);padding:5px 12px;border-radius:99px;font-size:.85rem} .chip b{color:var(--gold)}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:28px;max-width:1240px;margin:0 auto;padding:24px 24px 80px}
+nav{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:4px;font-size:.9rem}
+nav a{padding:9px 12px;border-left:3px solid var(--line);color:var(--ink);text-decoration:none;background:#fff;border-radius:0 6px 6px 0}
+nav a:hover{border-left-color:var(--gold)} nav a small{display:block;color:var(--mut);font-size:.75rem}
+nav .t{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:8px 0 2px;font-weight:700}
+h2{font-size:1.35rem;margin:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:22px}
+.panel h2{margin-bottom:12px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f{border-top:3px solid var(--ind);padding-top:10px} .f b{display:block;font-size:1.25rem;letter-spacing:-.02em} .f span{font-size:.83rem;color:var(--mut)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.col h3{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+.col.sab h3{color:#067647} .col.fal h3{color:#B54708}
+.col ul{margin:0;padding:0;list-style:none} .col li{padding:8px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.src{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:1px;background:#EEF0F4;color:#475467}
+.src.ig{background:#EDEBFF;color:#4338CA} .src.ia{background:#FFF4D6;color:#8A6100} .src.cl{background:#DDF5E6;color:#067647}
+.alert{background:#FFF8E0;border:1px solid #F4D77A;border-left:5px solid var(--gold)}
+.alert ul{margin:8px 0 0;padding-left:18px} .alert li{margin:5px 0;font-size:.95rem}
+.bloco{margin-bottom:30px;scroll-margin-top:12px}
+.bh{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:10px 10px 0 0;padding:12px 18px}
+.bh h2{font-size:1.1rem;color:#fff} .tm{background:var(--gold);color:var(--ink);font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:99px}
+.q{display:grid;grid-template-columns:54px 1fr 70px;gap:12px;background:#fff;border:1px solid var(--line);border-top:0;padding:18px 16px}
+.q:last-child{border-radius:0 0 10px 10px}
+.qn{width:42px;height:42px;border-radius:50%;background:var(--ind);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.q.a .qn{background:#98A2B3}
+.q.e{box-shadow:inset 5px 0 0 var(--gold)}
+.badge{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:4px}
+.badge.e{background:var(--gold);color:var(--ink)} .badge.a{background:#EAECF0;color:#475467}
+.q h3{margin:8px 0 8px;font-size:1.28rem;line-height:1.35;letter-spacing:-.01em}
+.q p{margin:5px 0;font-size:.92rem} .why{color:#344054} .note{color:var(--ind)} .ctx{background:#F4F3FF;border-radius:6px;padding:7px 10px;color:#3D3A99}
+textarea{width:100%;min-height:62px;margin-top:8px;border:1px dashed #C5CAD5;border-radius:6px;padding:8px 10px;font:inherit;font-size:.9rem;resize:vertical;background:#FBFBFD}
+.done{font-size:.8rem;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:4px;padding-top:6px;cursor:pointer}
+.done input{width:22px;height:22px;accent-color:#067647}
+.q:has(input:checked){background:#F2FBF5} .q:has(input:checked) h3{color:#667085}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.no li::marker{color:#B42318} .ok li::marker{color:#067647} .dos ul{margin:0;padding-left:20px} .dos li{margin:7px 0;font-size:.95rem}
+.cl label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);font-size:.95rem} .cl input{margin-top:4px;width:18px;height:18px}
+footer{color:var(--mut);font-size:.8rem;margin-top:10px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr} nav{position:static;flex-direction:row;flex-wrap:wrap} .g4{grid-template-columns:1fr 1fr} .g2,.dos{grid-template-columns:1fr} .q{grid-template-columns:42px 1fr} .done{grid-column:2;flex-direction:row} header{padding:20px}}
+@media print{nav,textarea{display:none} .wrap{display:block} body{background:#fff} .q{break-inside:avoid} header,.bh,.badge.e,.tm{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<header><div class="k">Roteiro de triagem · uso interno</div><h1>Grupo Frialto · Gisele</h1>
+<div class="chips"><span class="chip"><b>Quando</b> quinta, 17/12/2026, 10:00</span><span class="chip"><b>Quem conduz</b> Marco</span><span class="chip"><b>Duração</b> 30 min</span><span class="chip"><b>Onde</b> Google Meet</span><span class="chip"><b>Origem</b> Chatwoot #126 · canal orgânico · qualificado pela Mariana (IA)</span></div></header>
+<div class="wrap">
+<nav><div class="t">Antes da call</div><a href="#ctx">Contexto em 1 minuto</a><a href="#sab">Já sabemos x falta saber</a><div class="t">Durante a call</div><a href="#b0">Abertura <small>2 min</small></a><a href="#b1">Contexto e objetivo <small>6 min</small></a><a href="#b2">Quem precisamos alcançar e por onde <small>6 min</small></a><a href="#b3">Histórico e capacidade <small>8 min</small></a><a href="#b4">Investimento e decisão <small>5 min</small></a><a href="#b5">Acessos e fechamento <small>3 min</small></a><div class="t">Depois</div><a href="#cuidados">O que não fazer</a><a href="#check">Checklist ao desligar</a></nav>
+<main>
+
+<section class="panel" id="ctx"><h2>Contexto em 1 minuto</h2>
+<div class="g4">
+<div class="f"><b>2.400 pessoas</b><span>em três plantas, em Mato Grosso <em>(dito por ela, via resumo da Mariana)</em></span></div>
+<div class="f"><b>15.434</b><span>seguidores no @frialtooficial, 340 publicações (Instagram público, 17/12/2026)</span></div>
+<div class="f"><b>Engajamento interno</b><span>foi a prioridade que ela escolheu, antes de atrair candidatos</span></div>
+<div class="f"><b>Sem verba definida</b><span>“Inicialmente não temos uma verba definida.” Pediu para ver a proposta.</span></div>
+</div></section>
+
+<section class="panel alert"><h2>Leia antes de entrar</h2><ul>
+<li><b>Ouça os áudios dela antes da call.</b> Ela mandou 5 áudios (1:55, 0:34, 0:19, 0:33 e 2:23) e o Chatwoot não os transcreveu. O que está neste roteiro sobre eles vem do resumo da Mariana, e não foi conferido.</li>
+<li><b>Quem decide ainda é desconhecido.</b> A Mariana perguntou quem aprova a contratação e a resposta veio em áudio, sem registro.</li>
+<li><b>Não é um projeto de vendas.</b> É comunicação interna e marca empregadora. A pergunta de ticket médio e de capacidade de atendimento não serve aqui; a meta precisa vir dela.</li>
+<li><b>Cuidado com o escopo.</b> São três plantas. Não prometer captação em cada unidade, equipe dedicada, TV corporativa ou aplicativo antes da proposta.</li>
+</ul></section>
+
+<section class="panel" id="sab"><h2>Já sabemos x falta saber</h2>
+<div class="g2">
+<div class="col sab"><h3>Já sabemos (não perguntar de novo)</h3><ul>
+<li>Quer um acompanhamento <b>recorrente</b>, e não peças avulsas <span class="src cl">Ela disse</span></li>
+<li>Prioridade: fortalecer o engajamento interno <span class="src cl">Ela disse</span></li>
+<li>Pretende uma linha visual e editorial única, com materiais que ajudem os gestores a comunicar <span class="src ia">Resumo da IA</span></li>
+<li>Canais hoje: mural e e-mail; a operação fica de fora <span class="src ia">Resumo da IA</span></li>
+<li>Instagram: processo seletivo e história de colaborador são o que mais rende <span class="src ig">Instagram</span></li>
+<li>Bio traz currículo por WhatsApp e portal de parceiros <span class="src ig">Instagram</span></li></ul></div>
+<div class="col fal"><h3>Falta saber</h3><ul>
+<li>Quem decide, quem aprova, quando decide <span class="src">Pendente</span></li>
+<li>Faixa de investimento e como a verba é aprovada <span class="src">Pendente</span></li>
+<li>Meta em indicador, dito por ela <span class="src">Pendente</span></li>
+<li>Quem faz a comunicação hoje e experiências anteriores <span class="src">Pendente</span></li>
+<li>Regras para gravar nas plantas e restrições <span class="src">Pendente</span></li>
+<li>Por onde começar: qual planta e qual público <span class="src">Pendente</span></li>
+<li>Manual de marca e materiais existentes <span class="src">Pendente</span></li></ul></div>
+</div></section>
+
+<section class="bloco" id="b0"><div class="bh"><h2>Abertura</h2><span class="tm">2 min</span></div><article class="q e" id="q1">
+  <div class="qn">1</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Gisele, obrigado por separar esse tempo. Combinamos 30 minutos, certo? Eu ouvi os seus áudios e queria confirmar o que entendi. Posso resumir e você me corrige?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Ela falou por áudio e a Mariana (IA) registrou: 2.400 pessoas, três plantas, mural e e-mail como canais, prioridade em fortalecer o engajamento interno e interesse em acompanhamento recorrente.</p>
+    <p class="why"><b>Por que perguntar:</b> Mostra que a conversa anterior foi aproveitada, evita repetir perguntas que ela já respondeu e abre espaço para ela corrigir.</p>
+    <p class="note"><b>Anotar:</b> Se ela corrigiu algo do resumo (2.400 pessoas, três plantas, mural e e-mail). Pedir licença para gravar a conversa.</p>
+    <textarea data-k="t1" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c1"> feito</label>
+</article></section><section class="bloco" id="b1"><div class="bh"><h2>Contexto e objetivo</h2><span class="tm">6 min</span></div><article class="q e" id="q2">
+  <div class="qn">2</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Como o Grupo Frialto chegou até a Alma?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> A origem entrou como orgânico, sem detalhe. Mostra o que ela viu e o que esperava encontrar.</p>
+    <p class="note"><b>Anotar:</b> Canal, quem indicou, o que viu antes de chamar.</p>
+    <textarea data-k="t2" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c2"> feito</label>
+</article><article class="q e" id="q3">
+  <div class="qn">3</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Daqui a 12 meses, o que precisa ter mudado na comunicação do Frialto? E por que isso é importante agora?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Ela escolheu “fortalecer o engajamento interno” antes de atrair candidatos. O Instagram hoje mostra muito conteúdo de processo seletivo.</p>
+    <p class="why"><b>Por que perguntar:</b> É o objetivo e o motivo. A conversa até aqui tratou de engajamento interno e de marca empregadora, e ainda não está claro qual vem primeiro nem o que dispara a urgência.</p>
+    <p class="note"><b>Anotar:</b> Frase exata. Se citar prazo, evento ou pressão interna, anotar.</p>
+    <textarea data-k="t3" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c3"> feito</label>
+</article><article class="q e" id="q4">
+  <div class="qn">4</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“O que mais pesa hoje quando o assunto é comunicar com o time? Se pudesse mudar uma coisa amanhã, qual seria?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> A frase da dor é a base das telas da dor e da recomendação na proposta.</p>
+    <p class="note"><b>Anotar:</b> Frase exata, sem parafrasear.</p>
+    <textarea data-k="t4" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c4"> feito</label>
+</article></section><section class="bloco" id="b2"><div class="bh"><h2>Quem precisamos alcançar e por onde</h2><span class="tm">6 min</span></div><article class="q e" id="q5">
+  <div class="qn">5</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Dessas 2.400 pessoas, quem é o público mais difícil de alcançar hoje? Operação, liderança ou administrativo? Em qual das três plantas?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Ela fala em “três plantas”. O Instagram já mostra conteúdo de Sinop e de Matupá; confirmar com ela quais são as três plantas.</p>
+    <p class="why"><b>Por que perguntar:</b> O escopo muda conforme o público e a planta. Sem isso, a proposta fica genérica ou promete cobertura que não cabe.</p>
+    <p class="note"><b>Anotar:</b> Distribuição do time por planta e por função. Se começar por uma planta, qual.</p>
+    <textarea data-k="t5" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c5"> feito</label>
+</article><article class="q e" id="q6">
+  <div class="qn">6</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Como a informação chega hoje até quem está na operação? O que funciona e o que não funciona?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Pelo resumo da Mariana, mural e e-mail são os canais e deixam parte da operação de fora. Conferir com ela.</p>
+    <p class="why"><b>Por que perguntar:</b> Entende onde a comunicação trava antes de propor canal, formato ou frequência.</p>
+    <p class="note"><b>Anotar:</b> Canais usados (mural, e-mail, WhatsApp, reunião de equipe), quem manda, com que frequência. A operação tem celular e tempo para consumir conteúdo?</p>
+    <textarea data-k="t6" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c6"> feito</label>
+</article><article class="q a" id="q7">
+  <div class="qn">7</div>
+  <div class="qb">
+    <span class="badge a">Se der tempo</span>
+    <h3>“O Instagram @frialtooficial serve a quem hoje: candidatos, colaboradores, clientes ou parceiros e pecuaristas?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Dados do perfil, em 17/12/2026: 15.434 seguidores e 340 publicações. Nas 12 mais recentes, os vídeos de processo seletivo e a história do colaborador de Matupá concentram 60% das curtidas e 94% dos comentários.</p>
+    <p class="why"><b>Por que perguntar:</b> O perfil mistura vaga, história de colaborador, qualidade do produto e mercados. Ela precisa dizer qual público vale mais.</p>
+    <p class="note"><b>Anotar:</b> Público prioritário e ordem de importância.</p>
+    <textarea data-k="t7" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c7"> feito</label>
+</article></section><section class="bloco" id="b3"><div class="bh"><h2>Histórico e capacidade</h2><span class="tm">8 min</span></div><article class="q e" id="q8">
+  <div class="qn">8</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Quem cuida hoje da comunicação e do conteúdo do Frialto? Já trabalharam com agência ou freelancer? Por quanto tempo, com que resultado e por que mudaram?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> Define se a Alma complementa uma equipe ou assume a frente, e revela o motivo de trocas anteriores.</p>
+    <p class="note"><b>Anotar:</b> Equipe interna (RH, marketing, comunicação), tempo, valor e motivo de saída de fornecedores anteriores.</p>
+    <textarea data-k="t8" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c8"> feito</label>
+</article><article class="q e" id="q9">
+  <div class="qn">9</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“O que faria você dizer, daqui a 6 meses, que valeu a pena? Existe algum indicador que vocês já acompanham?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> A meta precisa vir dela. Engajamento interno não tem a métrica óbvia que venda ou consulta têm.</p>
+    <p class="note"><b>Anotar:</b> Indicador dito por ela (por exemplo participação, rotatividade, número de candidatos). Não sugerir.</p>
+    <textarea data-k="t9" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c9"> feito</label>
+</article><article class="q e" id="q10">
+  <div class="qn">10</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Quem do Frialto participa e aprova o conteúdo? Quanto tempo vocês têm para gravar, e como funciona o acesso às plantas?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> Capacidade de aprovação e de captação definem o ritmo do projeto e o tipo de entrega.</p>
+    <p class="note"><b>Anotar:</b> Aprovadores, prazo de aprovação, dias e horários possíveis, acesso às plantas.</p>
+    <textarea data-k="t10" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c10"> feito</label>
+</article><article class="q e" id="q11">
+  <div class="qn">11</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Existe algo que não pode aparecer ou que vocês não querem fazer? Há regras para gravar dentro das plantas, como normas sanitárias, segurança ou autorização de imagem?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> Cuidado específico de um frigorífico: gravar dentro da produção pode ter regras próprias. Evita prometer o que não dá para executar.</p>
+    <p class="note"><b>Anotar:</b> Restrições, vetos, tom, regras de gravação, quem autoriza imagem de colaborador.</p>
+    <textarea data-k="t11" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c11"> feito</label>
+</article></section><section class="bloco" id="b4"><div class="bh"><h2>Investimento e decisão</h2><span class="tm">5 min</span></div><article class="q e" id="q12">
+  <div class="qn">12</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Vocês ainda não têm verba definida. Quem define isso no Frialto, e qual faixa mensal faria sentido para uma assessoria recorrente?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> “Inicialmente não temos uma verba definida.”</p>
+    <p class="why"><b>Por que perguntar:</b> Ela já disse que a verba não está definida. A pergunta serve para saber quem define e para ouvir uma faixa dela. Calar e esperar; não sugerir número.</p>
+    <p class="note"><b>Anotar:</b> Faixa dita por ela, quem aprova, e se já investiram em comunicação antes.</p>
+    <textarea data-k="t12" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c12"> feito</label>
+</article><article class="q e" id="q13">
+  <div class="qn">13</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Quem mais participa dessa decisão? Vocês estão comparando outras agências? O que pesa mais na escolha e quando pretendem decidir?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Ela pediu para ver a proposta. A Mariana respondeu que o Marco monta a proposta depois de entender as prioridades.</p>
+    <p class="why"><b>Por que perguntar:</b> A Mariana perguntou quem aprova e a resposta veio por áudio, sem registro. Vale perguntar de novo, de forma direta.</p>
+    <p class="note"><b>Anotar:</b> Decisor, quem mais entra na conversa, concorrentes, critério, prazo.</p>
+    <textarea data-k="t13" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c13"> feito</label>
+</article></section><section class="bloco" id="b5"><div class="bh"><h2>Acessos e fechamento</h2><span class="tm">3 min</span></div><article class="q a" id="q14">
+  <div class="qn">14</div>
+  <div class="qb">
+    <span class="badge a">Se der tempo</span>
+    <h3>“Vocês têm manual de marca ou padrão visual? Posso ver o que já foi produzido, o site e o portal de parceiros?”</h3>
+    <p class="ctx"><b>O que já sabemos:</b> Links públicos: frialto.com.br e parceiros.frialto.com.br. A bio do Instagram traz “Cadastre seu currículo” por WhatsApp.</p>
+    <p class="why"><b>Por que perguntar:</b> O objetivo dela é uma linha visual e editorial única. Saber se já existe um padrão ajuda a dimensionar o trabalho.</p>
+    <p class="note"><b>Anotar:</b> Manual de marca, materiais, acessos que podem ser compartilhados.</p>
+    <textarea data-k="t14" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c14"> feito</label>
+</article><article class="q e" id="q15">
+  <div class="qn">15</div>
+  <div class="qb">
+    <span class="badge e">Essencial</span>
+    <h3>“Deixa eu ver se entendi: o seu objetivo é [X], o que mais pesa é [frase dela], já tentaram [Y] e a meta é [indicador]. Faltou algo? Posso apresentar a proposta na [dia], às [hora]? Mais alguém precisa participar?”</h3>
+    
+    <p class="why"><b>Por que perguntar:</b> Fecha a triagem com resumo em voz alta, próxima reunião marcada e decisor confirmado.</p>
+    <p class="note"><b>Anotar:</b> Data e hora da apresentação, nomes de quem participa.</p>
+    <textarea data-k="t15" placeholder="Resposta dela, com a frase exata"></textarea>
+  </div>
+  <label class="done"><input type="checkbox" data-k="c15"> feito</label>
+</article></section>
+
+<section class="panel" id="ouro"><h2>Perguntas de ouro (use pelo menos duas)</h2>
+<ul><li>“Se daqui a 6 meses tudo der certo, o que terá mudado para quem está na operação?”</li><li>“O que acontece se nada mudar nos próximos 3 meses?”</li><li>“O que não pode dar errado nesse projeto?”</li><li>“Em que vocês já tentaram melhorar a comunicação e não funcionou?”</li></ul></section>
+
+<section class="panel" id="cuidados"><h2>O que fazer e o que não fazer</h2>
+<div class="dos"><div class="ok"><h3>Faça</h3><ul>
+<li>Perguntar, esperar e anotar a frase exata dela.</li>
+<li>Falar da Alma por no máximo 1 a 2 minutos.</li>
+<li>Usar só os números padrão da agência: desde 2019, +150 clientes, +25 nichos.</li>
+<li>Se ela pedir “como vocês trabalham?”, responder em uma frase e voltar à pergunta.</li></ul></div>
+<div class="no"><h3>Não faça</h3><ul>
+<li>Sugerir valor, meta ou orçamento.</li>
+<li>Prometer prazo, equipe dedicada, número de gravações ou cobertura das três plantas.</li>
+<li>Trazer notícias antigas sobre o grupo. Elas existem, são de datas misturadas e não verificamos a situação atual; só falar se ela trouxer o assunto.</li>
+<li>Contra-argumentar restrição que ela declarar.</li>
+<li>Interromper a resposta dela.</li></ul></div></div></section>
+
+<section class="panel cl" id="check"><h2>Checklist ao desligar</h2>
+<label><input type="checkbox" data-k="k1"> Pelo menos 12 dos 14 campos da ficha preenchidos</label>
+<label><input type="checkbox" data-k="k2"> Frase exata da dor anotada</label>
+<label><input type="checkbox" data-k="k3"> Meta e faixa de investimento ditas por ela</label>
+<label><input type="checkbox" data-k="k4"> Decisor, concorrentes, critério e prazo anotados</label>
+<label><input type="checkbox" data-k="k5"> Decisão de qualificação tomada: segue para a proposta, ou não, com o motivo registrado</label>
+<label><input type="checkbox" data-k="k6"> Próxima reunião marcada com data e hora</label>
+<footer>Depois da call: salvar a transcrição em analises/transcricoes/frialto-triagem-2026-12-17.txt e preencher a ficha com valor, quem disse e data. Campo não perguntado = pendente.</footer></section>
+</main></div>
+<script>
+document.querySelectorAll('[data-k]').forEach(function(el){var k='frialto-'+el.getAttribute('data-k');var v=localStorage.getItem(k);
+ if(el.type==='checkbox'){el.checked=v==='1';el.addEventListener('change',function(){localStorage.setItem(k,el.checked?'1':'0')})}
+ else{if(v)el.value=v;el.addEventListener('input',function(){localStorage.setItem(k,el.value)})}});
+</script></body></html>
