@@ -425,6 +425,9 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 #time .ent { padding: 16px 15px; }
 #time .ent b { font-size: .95rem; }
 #time .ent span { font-size: .84rem; display: block; }
+.entregaveis.e5 .chave { grid-column: span 2; }
+.dark .citacao { background: rgba(255,255,255,.06); margin-top: 24px; padding: 18px 26px; max-width: 900px; }
+.dark .citacao p { color: #fff; font-size: 1.12rem; }
 .cenas { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 22px; align-items: start; }
 .cena img { display: block; width: 100%; height: 350px; object-fit: contain; object-position: left top; }
 .cena b { display: block; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
@@ -441,6 +444,7 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 @media(max-width:900px){ .entregaveis.e3, .entregaveis.e5 { grid-template-columns: 1fr 1fr; } }
 @media(max-width:600px){
   .entregaveis.e3, .entregaveis.e5, .cenas { grid-template-columns: 1fr; }
+  .entregaveis.e5 .chave { grid-column: auto; }
   .cena img { height: auto; }
   .tema, .fases.f3 { grid-template-columns: 1fr; }
   .tema { gap: 4px; }
@@ -505,6 +509,7 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
   <div class="wrap">
     <div class="t-label">Objetivo</div>
     <h2 class="t-frase">Mais de 2.400 pessoas em três plantas. <em>Uma comunicação que chegue a todas elas.</em></h2>
+    <div class="citacao"><p>“(…) mais focado para a parte interna, trabalhar um pouquinho mais esse pertencimento. E sim, com isso, fortalecer um pouquinho fora a nossa marca (…), fora dos portões da empresa.”</p><cite>Gisele · conversa de 16/12/2026</cite></div>
     <div class="duas-col">
       <div class="bloco"><h3>Hoje</h3><ul><li>Muitas vagas em aberto e mão de obra difícil na região</li><li>E-mail e mural, que não alcançam todo o chão de fábrica</li><li>Sem um setor de marketing para cuidar do dia a dia</li></ul></div>
       <div class="bloco"><h3>Onde queremos chegar</h3><ul><li>O colaborador e a família informados e reconhecidos</li><li>O candidato encontra a vaga e consegue falar com a Frialto</li><li>Uma linha visual e editorial única para as três plantas</li></ul></div>
@@ -610,8 +615,8 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
   <div class="wrap">
     <div class="t-label">1 · Comunicar</div>
     <h2 class="t-frase">3 diárias de gravação por mês. <em>Uma delas só para a comunicação interna.</em></h2>
-    <div class="tres-col"><div class="bloco"><span class="tag">2 diárias · Institucional e vagas</span><h3>Para quem vê de fora</h3><ul><li>Gravação em Sinop</li><li>Até 10 vídeos editados por mês</li><li>Até 12 artes para os dois perfis e o LinkedIn</li><li>Pautas das três plantas</li></ul></div><div class="bloco"><span class="tag">1 diária exclusiva · Interno</span><h3>Para quem está dentro</h3><ul><li>Vídeos com colaboradores, RH, segurança e lideranças</li><li>Reconhecimento, aniversariantes e datas</li><li>Comunicados para os grupos de WhatsApp dos gestores</li></ul></div><div class="bloco"><span class="tag">Mídia off</span><h3>Para quem não abre e-mail</h3><ul><li>Até 6 peças por mês</li><li>Cartões, murais, cartazes e papel de parede</li><li>Arte pronta para a gráfica</li></ul></div></div>
-    <p class="t-nota">Os vídeos internos são definidos na pauta de cada mês, com o RH. Roteiros e artes são criados pela equipe da Alma e aprovados pela Frialto antes de circular. Vídeos institucionais com roteiro cinematográfico têm outra produção e são orçados à parte.</p>
+    <div class="tres-col"><div class="bloco"><span class="tag">2 diárias · Institucional e vagas</span><h3>Para quem vê de fora</h3><ul><li>Gravação em Sinop</li><li>Até 8 vídeos por diária, 16 por mês</li><li>Até 12 artes para os dois perfis e o LinkedIn</li><li>Pautas das três plantas</li></ul></div><div class="bloco"><span class="tag">1 diária exclusiva · Interno</span><h3>Para quem está dentro</h3><ul><li>Vídeos com colaboradores, RH, segurança e lideranças</li><li>Reconhecimento, aniversariantes e datas</li><li>Pauta definida todo mês com o RH</li></ul></div><div class="bloco"><span class="tag">Mídia off</span><h3>Tudo o que não vai para rede social</h3><ul><li>Até 6 peças por mês</li><li>Cards informativos para WhatsApp</li><li>Cartões, murais, cartazes e papel de parede</li></ul></div></div>
+    <p class="t-nota">Os vídeos internos são definidos na pauta de cada mês. Roteiros e artes são criados pela equipe da Alma e aprovados pela Frialto antes de circular. Vídeos institucionais com roteiro cinematográfico têm outra produção e são orçados à parte.</p>
   </div>
 </section>
 <section class="tela " id="sitenovo">
@@ -657,8 +662,8 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
 <section class="tela off" id="time">
   <div class="wrap">
     <div class="t-label">Quem executa</div>
-    <h2 class="t-frase">Dez especialistas. <em>Um coordenador de projeto à frente.</em></h2>
-<div class="entregaveis e5"><div class="ent chave"><b>Coordenador de projeto</b><span>Ponto único de contato: demandas, prazos, aprovações e resultados.</span></div><div class="ent"><b>Estrategista</b><span>Planeja o mês pelos objetivos de cada frente.</span></div><div class="ent"><b>Copywriter</b><span>Roteiros, comunicados e textos do site e anúncios.</span></div><div class="ent"><b>Designer</b><span>Redes, comunicação interna e impressos.</span></div><div class="ent"><b>Videomaker</b><span>Gravação nas 3 diárias mensais.</span></div><div class="ent"><b>Editor de vídeo</b><span>Edição e adaptação para cada canal.</span></div><div class="ent"><b>Gestor de tráfego</b><span>Anúncios de vagas e custo por candidato.</span></div><div class="ent"><b>Webdesigner</b><span>Site novo e atualização contínua.</span></div><div class="ent"><b>Desenvolvedor</b><span>IA no WhatsApp e integrações.</span></div><div class="ent"><b>Analista de CRM</b><span>Organização dos candidatos e dados para o RH.</span></div></div>
+    <h2 class="t-frase">Nove especialistas. <em>Um coordenador de projeto à frente.</em></h2>
+<div class="entregaveis e5"><div class="ent chave"><b>Coordenador de projeto</b><span>Ponto único de contato: demandas, prazos, aprovações e resultados.</span></div><div class="ent"><b>Estrategista</b><span>Planeja o mês pelos objetivos de cada frente.</span></div><div class="ent"><b>Social media</b><span>Analista de conteúdo: publica, responde e acompanha os perfis.</span></div><div class="ent"><b>Copywriter</b><span>Roteiros, comunicados e textos do site e anúncios.</span></div><div class="ent"><b>Designer</b><span>Artes para redes e peças de mídia off.</span></div><div class="ent"><b>Videomaker</b><span>Gravação, edição e adaptação dos vídeos.</span></div><div class="ent"><b>Gestor de tráfego</b><span>Anúncios de vagas e custo por candidato.</span></div><div class="ent"><b>Webdesigner</b><span>Site novo e atualização contínua.</span></div><div class="ent"><b>Dev e analista de CRM</b><span>IA no WhatsApp, integrações e dados para o RH.</span></div></div>
     <div class="fases f3">
       <div class="fase"><div class="fase-q">Toda semana</div><p>Demandas, aprovações e vagas abertas.</p></div>
       <div class="fase"><div class="fase-q">Todo mês</div><p>Reunião de resultados e pauta do mês seguinte.</p></div>
@@ -692,7 +697,7 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
   <div class="wrap">
     <div class="t-label">O que você recebe</div>
     <h2 class="t-frase">Tudo o que o plano entrega, <em>em detalhe.</em></h2>
-<div class="entregaveis "><div class="ent"><b>Coordenação e estratégia</b><span>Planejamento mensal, objetivos por frente e reunião de resultados.</span></div><div class="ent"><b>Gravação</b><span>3 diárias por mês em Sinop, 1 só para conteúdo interno.</span></div><div class="ent"><b>Vídeos</b><span>Até 10 por mês, mais os vídeos internos da diária exclusiva.</span></div><div class="ent"><b>Artes digitais</b><span>Até 12 por mês para Instagram e LinkedIn.</span></div><div class="ent"><b>Comunicação interna</b><span>Kit mensal para WhatsApp, e-mail e mural.</span></div><div class="ent"><b>Mídia off</b><span>Até 6 peças por mês, prontas para impressão.</span></div><div class="ent"><b>Gestão dos perfis</b><span>Canal da Frialto, perfil de Pessoas e LinkedIn.</span></div><div class="ent"><b>Site novo</b><span>Institucional e carreiras, com medição.</span></div><div class="ent"><b>Atualização do site</b><span>2 conteúdos novos por mês, matérias da Frialto e vagas toda semana.</span></div><div class="ent"><b>Tráfego para vagas</b><span>Campanhas por função e cidade.</span></div><div class="ent"><b>Captação ativa</b><span>Direct a quem comenta, apoio no LinkedIn e banco de candidatos.</span></div><div class="ent"><b>IA no WhatsApp</b><span>Atendimento, qualificação e envio ao RH da unidade.</span></div></div>
+<div class="entregaveis "><div class="ent"><b>Coordenação e estratégia</b><span>Planejamento mensal, objetivos por frente e reunião de resultados.</span></div><div class="ent"><b>Gravação</b><span>3 diárias por mês em Sinop, 1 só para conteúdo interno.</span></div><div class="ent"><b>Vídeos</b><span>Até 16 por mês, mais os vídeos internos da diária exclusiva.</span></div><div class="ent"><b>Artes digitais</b><span>Até 12 por mês para Instagram e LinkedIn.</span></div><div class="ent"><b>Comunicação interna</b><span>Pauta mensal com o RH para WhatsApp, e-mail e mural.</span></div><div class="ent"><b>Mídia off</b><span>Até 6 peças por mês fora das redes, como card de WhatsApp, cartão e mural.</span></div><div class="ent"><b>Gestão dos perfis</b><span>Publicação e respostas no canal da Frialto, perfil de Pessoas e LinkedIn.</span></div><div class="ent"><b>Site novo</b><span>Institucional e carreiras, com medição.</span></div><div class="ent"><b>Atualização do site</b><span>2 conteúdos novos por mês, matérias da Frialto e vagas toda semana.</span></div><div class="ent"><b>Tráfego para vagas</b><span>Campanhas por função e cidade.</span></div><div class="ent"><b>Captação ativa</b><span>Direct a quem comenta, apoio no LinkedIn e banco de candidatos.</span></div><div class="ent"><b>IA no WhatsApp</b><span>Atendimento, qualificação e envio ao RH da unidade.</span></div></div>
     <p class="t-nota"><b>Por conta da Frialto:</b> verba de anúncios, impressão e tarifas de mensagens do WhatsApp. <b>Fora do escopo:</b> plano de conteúdo, loja e redes da casa de carnes.</p>
   </div>
 </section>
@@ -711,8 +716,8 @@ footer { padding: 32px 40px; text-align: center; font-size: .78rem; color: var(-
   <div class="wrap">
     <div class="t-label">Para montar esse time por conta própria</div>
     <h2 class="t-frase">Quanto custaria <em>contratar cada profissional.</em></h2>
-    <div class="ancora"><div class="anc-linha"><span>Coordenador de projeto</span><b>R$ 6.500</b></div><div class="anc-linha"><span>Estrategista</span><b>R$ 3.993</b></div><div class="anc-linha"><span>Copywriter</span><b>R$ 3.500</b></div><div class="anc-linha"><span>Desenvolvedor</span><b>R$ 3.250</b></div><div class="anc-linha"><span>Editor de vídeo</span><b>R$ 3.125</b></div><div class="anc-linha"><span>Videomaker</span><b>R$ 3.030</b></div><div class="anc-linha"><span>Analista de CRM</span><b>R$ 2.997</b></div><div class="anc-linha"><span>Webdesigner</span><b>R$ 2.850</b></div><div class="anc-linha"><span>Gestor de tráfego</span><b>R$ 2.416</b></div><div class="anc-linha"><span>Designer</span><b>R$ 2.000</b></div><div class="anc-linha total"><span>Total do time por mês</span><b>R$ 33.661</b></div></div>
-    <p class="t-nota">Valor médio mensal de profissionais PJ/freelancer em cada função (mediana, Glassdoor Brasil, coleta de 09/10/2026, amostra pequena). Coordenador de projeto: valor de referência da agência. Não inclui verba de anúncios nem ferramentas.</p>
+    <div class="ancora"><div class="anc-linha"><span>Coordenador de projeto</span><b>R$ 6.500</b></div><div class="anc-linha"><span>Estrategista</span><b>R$ 3.993</b></div><div class="anc-linha"><span>Copywriter</span><b>R$ 3.500</b></div><div class="anc-linha"><span>Desenvolvedor e analista de CRM</span><b>R$ 3.250</b></div><div class="anc-linha"><span>Videomaker</span><b>R$ 3.030</b></div><div class="anc-linha"><span>Webdesigner</span><b>R$ 2.850</b></div><div class="anc-linha"><span>Gestor de tráfego</span><b>R$ 2.416</b></div><div class="anc-linha"><span>Social media</span><b>R$ 2.300</b></div><div class="anc-linha"><span>Designer</span><b>R$ 2.000</b></div><div class="anc-linha total"><span>Total do time por mês</span><b>R$ 29.839</b></div></div>
+    <p class="t-nota">Valor médio mensal de profissionais PJ/freelancer em cada função (mediana, Glassdoor Brasil, coleta de 09/10/2026, amostra pequena). Coordenador de projeto: valor de referência da agência. Quem acumula duas funções conta um só valor. Não inclui verba de anúncios nem ferramentas.</p>
   </div>
 </section>
 <section class="tela dark" id="dor">
